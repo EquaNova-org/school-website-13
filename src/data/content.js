@@ -127,4 +127,4 @@ export const content = {
   },
 };
 
-export const EMAIL = 'hamdamovadilobar25@gmail.com';
+export const EMAIL = 'neo833540@gmail.com';
